@@ -1,5 +1,14 @@
 # AI Automation Engineer Challenge
 
+# Submission Notes
+
+This repository contains my solution to the VizzyLabs AI Automation Engineer challenge.
+
+Key changes:
+- Moved from binary flag-based decisions to score-based evaluation
+- Improved interpretability with reasoning output
+- Considered trade-offs between false positives and false negatives
+
 **Time Limit:** 15 minutes
 **Position:** AI Automation Engineer
 
